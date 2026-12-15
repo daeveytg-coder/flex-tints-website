@@ -51,46 +51,46 @@
       label: 'Residential',
       intro: "Keep the sun out, your energy bills down, and your furniture from fading — without losing natural light.",
       items: [
-        { name: 'Neutral Window Film', desc: 'Cuts harsh glare and blocks heat before it enters your home, while protecting furniture and floors from UV fading.' },
-        { name: 'One-Way Privacy Film', desc: 'Mirrored by day for total privacy in bedrooms and living rooms, without pulling the blinds.' },
-        { name: 'Solar Film', desc: 'Lowers indoor temperatures and cooling costs while reducing glare on hot days.' },
-        { name: 'Security Film', desc: 'Holds glass together on impact, making forced entry far more difficult at ground-floor windows.' },
-        { name: 'Frost & Decorative Film', desc: 'Privacy for bathrooms, home offices, and glass doors, with custom patterns or your own design.' },
-        { name: 'Gradient & Color Film', desc: 'Custom gradients and transparent colors for accent glass, interior doors, and statement windows.' }
+        { icon: '🪟', name: 'Neutral Window Film', desc: 'Cuts harsh glare and blocks heat before it enters your home, while protecting furniture and floors from UV fading.' },
+        { icon: '🕶️', name: 'One-Way Privacy Film', desc: 'Mirrored by day for total privacy in bedrooms and living rooms, without pulling the blinds.' },
+        { icon: '🔥', name: 'Solar Film', desc: 'Lowers indoor temperatures and cooling costs while reducing glare on hot days.' },
+        { icon: '🛡️', name: 'Security Film', desc: 'Holds glass together on impact, making forced entry far more difficult at ground-floor windows.' },
+        { icon: '❄️', name: 'Frost & Decorative Film', desc: 'Privacy for bathrooms, home offices, and glass doors, with custom patterns or your own design.' },
+        { icon: '🎨', name: 'Gradient & Color Film', desc: 'Custom gradients and transparent colors for accent glass, interior doors, and statement windows.' }
       ]
     },
     commercial: {
       label: 'Commercial',
       intro: "From break-in deterrence to privacy glass for offices, built for buildings that see daily traffic.",
       items: [
-        { name: 'Neutral Window Film', desc: 'Cuts glare and heat for employees and customers while protecting interior finishes from UV fading.' },
-        { name: 'One-Way Window Film', desc: 'Mirrored storefront privacy by day, without sacrificing your view out.' },
-        { name: 'Solar Film', desc: 'Lowers cooling costs and hot spots across large glass storefronts and office windows.' },
-        { name: 'Security Film', desc: 'Engineered to hold glass firmly on impact, deterring break-ins and reducing shatter risk from storms.' },
-        { name: 'Anti-Graffiti Film', desc: 'A sacrificial layer that protects glass from vandalism, scratching, and acid etching — wipe clean or replace instead of re-glazing.' },
-        { name: 'Frost Films', desc: 'Sleek privacy for conference rooms and offices, with custom logos or patterns available.' },
-        { name: 'Etched Glass Patterns', desc: 'The look of etched glass at a fraction of the cost, with corporate branding and logos available.' },
-        { name: 'Borders & Banding', desc: 'Horizontal or vertical banding that defines spaces and makes glass doors visible to prevent collisions.' }
+        { icon: '🪟', name: 'Neutral Window Film', desc: 'Cuts glare and heat for employees and customers while protecting interior finishes from UV fading.' },
+        { icon: '🕶️', name: 'One-Way Window Film', desc: 'Mirrored storefront privacy by day, without sacrificing your view out.' },
+        { icon: '🔥', name: 'Solar Film', desc: 'Lowers cooling costs and hot spots across large glass storefronts and office windows.' },
+        { icon: '🛡️', name: 'Security Film', desc: 'Engineered to hold glass firmly on impact, deterring break-ins and reducing shatter risk from storms.' },
+        { icon: '⚫', name: 'Anti-Graffiti Film', desc: 'A sacrificial layer that protects glass from vandalism, scratching, and acid etching — wipe clean or replace instead of re-glazing.' },
+        { icon: '❄️', name: 'Frost Films', desc: 'Sleek privacy for conference rooms and offices, with custom logos or patterns available.' },
+        { icon: '◽', name: 'Etched Glass Patterns', desc: 'The look of etched glass at a fraction of the cost, with corporate branding and logos available.' },
+        { icon: '➖', name: 'Borders & Banding', desc: 'Horizontal or vertical banding that defines spaces and makes glass doors visible to prevent collisions.' }
       ]
     },
     auto: {
       label: 'Auto',
       intro: "Pick your shade below, then compare our two flagship auto films.",
       items: [
-        { name: 'VIVICLEAR Glare Reduction', desc: 'Polarized film that targets the 580nm light most responsible for eye strain, for sharper contrast and relaxed vision.' },
-        { name: 'Headlight / Taillight Tinting', desc: 'Light, medium, or dark smoke to sharpen your car’s look.' },
-        { name: 'Tint Removal', desc: 'Clean, residue-free removal of old or bubbling film, without damaging glass or defroster lines.' }
+        { icon: '👁️', name: 'VIVICLEAR Glare Reduction', desc: 'Polarized film that targets the 580nm light most responsible for eye strain, for sharper contrast and relaxed vision.' },
+        { icon: '🚨', name: 'Headlight / Taillight Tinting', desc: 'Light, medium, or dark smoke to sharpen your car’s look.' },
+        { icon: '🧽', name: 'Tint Removal', desc: 'Clean, residue-free removal of old or bubbling film, without damaging glass or defroster lines.' }
       ]
     },
     marine: {
       label: 'Marine',
       intro: "Marine-grade film built to handle sun, spray, and salt without breaking down.",
       items: [
-        { name: 'Marine UV & Heat Window Film', desc: 'Cuts heat and blocks 99% of UV rays across helm, cabin, and cuddy windows, keeping the interior cooler and protected.' },
-        { name: 'Marine-Grade Security Film', desc: 'Saltwater and UV-resistant film that holds glass together on impact, built for life on the water.' },
-        { name: 'Anti-Glare Helm Film', desc: 'Polarized glare reduction for clearer sightlines at the helm in direct sun.' },
-        { name: 'Cabin Privacy Film', desc: 'Frosted or one-way film for cabin and head windows, for privacy at the dock or anchor.' },
-        { name: 'Hull & Console Protection Film', desc: 'Clear protective film that shields gelcoat and console surfaces from scuffs, spray, and sun.' }
+        { icon: '🔥', name: 'Marine UV & Heat Window Film', desc: 'Cuts heat and blocks 99% of UV rays across helm, cabin, and cuddy windows, keeping the interior cooler and protected.' },
+        { icon: '🛡️', name: 'Marine-Grade Security Film', desc: 'Saltwater and UV-resistant film that holds glass together on impact, built for life on the water.' },
+        { icon: '👁️', name: 'Anti-Glare Helm Film', desc: 'Polarized glare reduction for clearer sightlines at the helm in direct sun.' },
+        { icon: '🕶️', name: 'Cabin Privacy Film', desc: 'Frosted or one-way film for cabin and head windows, for privacy at the dock or anchor.' },
+        { icon: '⚓', name: 'Hull & Console Protection Film', desc: 'Clear protective film that shields gelcoat and console surfaces from scuffs, spray, and sun.' }
       ]
     }
   };
@@ -475,20 +475,24 @@
       card.className = 'card item-card';
       card.setAttribute('role', 'button');
       card.setAttribute('tabindex', '0');
-      card.style.padding = '26px';
+      card.style.padding = '28px';
       card.style.textAlign = 'left';
       card.style.width = '100%';
+      card.style.boxSizing = 'border-box';
       card.style.cursor = 'pointer';
       card.style.position = 'relative';
+      card.style.overflow = 'hidden';
       card.style.borderColor = selected ? ACCENT : 'rgba(255,255,255,0.08)';
       card.innerHTML =
         '<div class="cat-check" style="opacity:' + (selected ? 1 : 0) + ';transform:scale(' + (selected ? 1 : 0.4) + ')" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></div>' +
+        '<div style="font-size:20px;line-height:1;margin-bottom:10px;filter:grayscale(0.25) brightness(1.1) drop-shadow(0 0 6px rgba(227,19,28,0.35))" aria-hidden="true"></div>' +
         '<h3 style="margin:0 0 10px 0;font-size:16px;color:#fff;font-weight:700;padding-right:24px"></h3>' +
-        '<p style="margin:0;font-size:14px;line-height:1.6;color:#9A9A9A"></p>' +
+        '<p style="margin:0;font-size:14px;line-height:1.6;color:#9A9A9A;overflow-wrap:break-word;word-break:break-word"></p>' +
         '<div style="overflow:hidden;max-height:' + (selected ? '44px' : '0px') + ';opacity:' + (selected ? 1 : 0) + ';transition:max-height 0.3s ease,opacity 0.25s ease">' +
         '<a href="#contact" class="btn btn-outline" style="margin-top:14px;padding:8px 16px;font-size:12px">Request This →</a></div>';
       card.querySelector('h3').textContent = it.name;
       card.querySelector('p').textContent = it.desc;
+      if (it.icon) { card.querySelector('div[aria-hidden="true"]:nth-of-type(2)').textContent = it.icon; }
       var pick = function () {
         state.selectedItem = state.selectedItem === it.name ? null : it.name;
         renderCategory();
