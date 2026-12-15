@@ -42,8 +42,8 @@
   var vehicleTypes = ['2-Door Coupe', 'Sedan', 'Regular-Cab Truck', 'Extended-Cab Truck', 'Crew-Cab Truck', 'Compact SUV', 'Midsize / 3-Row SUV', 'Full-Size / XL SUV', 'Minivan'];
 
   var filmData = {
-    nitro: { name: 'NITRO — Carbon Tinting', desc: "A state-of-the-art carbon window film built with nano-technology for lasting performance. Strong heat rejection and a deep, rich color that won't fade, in a sleek, non-reflective finish." },
-    ice: { name: 'ICE — Nano-Ceramic', desc: "Ceramic-pigment polyester with no dyes, for a rich factory-charcoal color that won't fade. Up to 95% infrared heat absorption and 65% total solar energy rejection, plus 99% UV protection." }
+    nitro: { name: 'NITRO — Carbon Tinting', desc: "Our entry-level film — a bold, non-reflective matte black finish with solid heat rejection at a lower price point. A clean factory look that won't fade or go purple." },
+    ice: { name: 'ICE — Nano-Ceramic', desc: "Our top-of-the-line film — built for maximum heat rejection and optical clarity. Up to 95% infrared heat rejection, 65% total solar energy rejection, and 99% UV protection, in a rich factory-charcoal color that won't fade." }
   };
 
   var categoryData = {
