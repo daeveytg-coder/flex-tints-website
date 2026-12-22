@@ -583,20 +583,64 @@
   /* ---------------------------------------------------------------- */
   /* FORM SUBMIT (client-side only, no backend)                        */
   /* ---------------------------------------------------------------- */
+  function submitToWeb3Forms(form, onSuccess, onError) {
+    var data = new FormData(form);
+    var btn = form.querySelector('button[type="submit"]');
+    var originalText = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Accept': 'application/json' },
+      body: data
+    })
+      .then(function (res) { return res.json(); })
+      .then(function (json) {
+        if (json.success) {
+          onSuccess();
+        } else {
+          btn.disabled = false;
+          btn.textContent = originalText;
+          onError();
+        }
+      })
+      .catch(function () {
+        btn.disabled = false;
+        btn.textContent = originalText;
+        onError();
+      });
+  }
+
   function initForms() {
     var quoteForm = $('quoteForm');
     quoteForm.addEventListener('submit', function (e) {
       e.preventDefault();
-      state.submitted = true;
-      $('quoteFormSubmit').textContent = "Sent — We'll Reach Out Shortly";
+      submitToWeb3Forms(
+        quoteForm,
+        function () {
+          state.submitted = true;
+          $('quoteFormSubmit').textContent = "Sent — We'll Reach Out Shortly";
+        },
+        function () {
+          $('quoteFormSubmit').textContent = "Couldn't send — please call or text us";
+        }
+      );
     });
 
     var drawerForm = $('drawerForm');
     drawerForm.addEventListener('submit', function (e) {
       e.preventDefault();
-      state.drawerSubmitted = true;
-      drawerForm.style.display = 'none';
-      $('drawerConfirmed').style.display = 'block';
+      submitToWeb3Forms(
+        drawerForm,
+        function () {
+          state.drawerSubmitted = true;
+          drawerForm.style.display = 'none';
+          $('drawerConfirmed').style.display = 'block';
+        },
+        function () {
+          $('drawerFormSubmit').textContent = "Couldn't send — please call or text us";
+        }
+      );
     });
   }
 
